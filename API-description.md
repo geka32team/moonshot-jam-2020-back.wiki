@@ -10,7 +10,7 @@ Every API method returns JSON-encoded string as its response. Response's propert
     * mandatory
 * `message` - error message if an error happened
     * type _**_string_**_
-    * optional
+    * mandatory if error happened
 * method specific set of attributes
     * optional
 

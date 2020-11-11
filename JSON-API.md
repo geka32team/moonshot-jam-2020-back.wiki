@@ -1,4 +1,3 @@
-# JSON API
 All requests require `Content-Type: application/json` HTTP header.  
 All requests should use `POST` HTTP method until another one is specified.  
 Params are sent as a JSON-encoded string.  

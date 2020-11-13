@@ -33,3 +33,23 @@ Not needed.
 
 **Return**:  
 No method specific attributes.
+
+## signin
+Sign-in as a register user and create a session.
+
+**Authorization**:  
+Not needed.
+
+**Endpoint**:  
+`/api/signin`
+
+**Params**:
+* `username`
+    * type _**string**_
+    * required
+* `password`
+    * type _**string**_
+    * required
+
+**Return**:  
+No method specific attributes.

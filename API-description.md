@@ -53,3 +53,18 @@ Not needed.
 
 **Return**:  
 No method specific attributes.
+
+## signout
+Sign out a signed in user. Clear a session if any exists.
+
+**Authorization**:  
+Not needed.
+
+**Endpoint**:  
+`/api/signout`
+
+**Params**:
+No params.
+
+**Return**:  
+No method specific attributes.

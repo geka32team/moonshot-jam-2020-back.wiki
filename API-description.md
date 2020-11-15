@@ -58,7 +58,7 @@ No method specific attributes.
 Sign out a signed in user. Clear a session if any exists.
 
 **Authorization**:  
-Not needed.
+Required.
 
 **Endpoint**:  
 `/api/signout`
